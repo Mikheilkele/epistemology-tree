@@ -1,0 +1,7 @@
+book.pdf
+book.md
+*.jpeg
+img_raw/
+.claude/
+epistemology-tree.html
+__pycache__/
