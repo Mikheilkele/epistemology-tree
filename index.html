@@ -122,9 +122,15 @@ kbd{font-family:inherit;font-size:12px;border:1px solid #bbb;border-bottom-width
 .ol7{margin:0;padding-left:22px;columns:2;column-gap:28px;font-size:14.5px}
 .ol7 li{margin-bottom:6px;break-inside:avoid}
 .venn{width:100%;height:auto;display:block;margin-bottom:8px}
-.venn circle{stroke:var(--subj);stroke-width:2}
-.venn .v1{fill:rgba(86,64,163,.12)} .venn .v2{fill:rgba(86,64,163,.22)} .venn .v3{fill:rgba(53,95,140,.14);stroke:var(--mod)}
-.venn text{font-size:12px;fill:var(--ink);font-family:var(--f-body)} .venn .sm{font-size:10px}
+.venn .m-box{fill:rgba(53,95,140,.11);stroke:var(--mod);stroke-width:1.7}
+.venn .p-box{fill:rgba(86,64,163,.10);stroke:var(--subj);stroke-width:1.7}
+.venn .outer-box{fill:none;stroke:var(--ink2);stroke-width:2}
+.venn .m-circ{fill:rgba(53,95,140,.13);stroke:var(--mod);stroke-width:2}
+.venn .p-circ{fill:rgba(86,64,163,.13);stroke:var(--subj);stroke-width:2}
+.venn .ring{fill:none;stroke-width:1.2;opacity:.55}
+.venn .arr{stroke:var(--ink);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.venn .arr-head{fill:var(--ink)}
+.venn text{font-size:11px;font-weight:600;fill:var(--ink);font-family:var(--f-body)} .venn .sm{font-size:9.5px}
 
 /* ── zone plaques ── */
 .zplate{position:absolute;display:flex;align-items:center;gap:34px;pointer-events:none}
@@ -401,8 +407,8 @@ clusters: [
     { img:"rorty", n:"რიჩარდ რორტი", o:"Richard Rorty", y:"1931–2007",
       t:"ამერიკული პრაგმატიზმის „პოსტმოდერნისტული ვერსია“. კროტი მას მხოლოდ ასახელებს.",
       k:["ნეოპრაგმატიზმი"] },
-    { kind:"concept", title:"ფიგურა 6 · გადაფარვა",
-      body:`<svg class="venn" viewBox="0 0 300 190" role="img" aria-label="სტრუქტურალიზმის, პოსტსტრუქტურალიზმისა და პოსტმოდერნიზმის გადაფარვა"><circle cx="105" cy="95" r="80" class="v1"/><circle cx="148" cy="95" r="48" class="v2"/><circle cx="210" cy="95" r="72" class="v3"/><text x="40" y="40">სტრუქტურალიზმი</text><text x="120" y="98" class="sm">პოსტ-</text><text x="118" y="110" class="sm">სტრუქტ.</text><text x="215" y="178">პოსტმოდერნიზმი</text></svg>
+    { kind:"concept", title:"ფიგურა 6 · მიმართებები და გადაფარვა",
+      body:`<svg class="venn" viewBox="0 0 320 266" role="img" aria-label="ფიგურა 6: მოდერნულობა, პოსტმოდერნულობა, მოდერნიზმი, პოსტმოდერნიზმი, სტრუქტურალიზმი და პოსტსტრუქტურალიზმი"><rect x="12" y="10" width="104" height="154" class="outer-box"/><rect x="16" y="14" width="96" height="71" class="m-box"/><rect x="16" y="89" width="96" height="71" class="p-box"/><circle cx="64" cy="214" r="46" class="p-circ"/><circle cx="64" cy="214" r="42" class="ring" stroke="var(--subj)"/><circle cx="236" cy="48" r="42" class="m-circ"/><circle cx="236" cy="48" r="38" class="ring" stroke="var(--mod)"/><circle cx="236" cy="138" r="46" class="p-circ"/><circle cx="236" cy="138" r="42" class="ring" stroke="var(--subj)"/><circle cx="236" cy="212" r="48" class="p-circ"/><circle cx="236" cy="212" r="44" class="ring" stroke="var(--subj)"/><path d="M124 48H186" class="arr"/><path d="M118 48l8-4.5v9zM192 48l-8-4.5v9z" class="arr-head"/><path d="M124 128H182" class="arr"/><path d="M118 128l8-4.5v9zM188 128l-8-4.5v9z" class="arr-head"/><path d="M118 213H180" class="arr"/><path d="M112 213l8-4.5v9zM186 213l-8-4.5v9z" class="arr-head"/><path d="M275 64Q304 94 282 121" class="arr"/><path d="M278 126l3-9 7 5.5z" class="arr-head"/><path d="M236 156V194" class="arr" stroke-width="3"/><path d="M236 148l-5.5 9h11zM236 202l-5.5-9h11z" class="arr-head"/><text x="64" y="53" text-anchor="middle">მოდერნულობა</text><text x="64" y="121" text-anchor="middle">პოსტ-</text><text x="64" y="135" text-anchor="middle">მოდერნულობა</text><text x="64" y="218" text-anchor="middle" class="sm">სტრუქტურალიზმი</text><text x="236" y="52" text-anchor="middle">მოდერნიზმი</text><text x="236" y="122" text-anchor="middle">პოსტ-</text><text x="236" y="136" text-anchor="middle">მოდერნიზმი</text><text x="236" y="218" text-anchor="middle" class="sm">პოსტ-</text><text x="236" y="230" text-anchor="middle" class="sm">სტრუქტურალიზმი</text></svg>
       <p>„არსებობს პოსტსტრუქტურალიზმები, რომლებიც სულაც არ არის პოსტმოდერნისტული, და პოსტმოდერნიზმის ფორმები, რომლებიც არც სტრუქტურალისტურია და არც პოსტსტრუქტურალისტური.“</p>` }
   ]},
 
@@ -550,7 +556,7 @@ clusters: [
       t:"სამყარო განუსაზღვრელია, „მნიშვნელობის პოტენციით ორსული“. სამყარო რომ პარადოქსულად დავინახოთ, „მისი ნაცნობი მიღება უნდა გავწყვიტოთ“ — „გავუშვათ ინტენციური ძაფები“. გამოცდილება „საბოლოო სასამართლოა“.",
       k:["განუსაზღვრელობა","სხეული","ინტენციური ძაფები"] },
     { kind:"concept", span:2, title:"„ახალი ფენომენოლოგია“ — კროტის კრიტიკა",
-      body:`<p>ინგლისურენოვან სამყაროში „ფენომენოლოგია“ ადამიანების <b>სუბიექტური, ყოველდღიური გამოცდილების</b> კვლევად იქცა. ჰუსერლის ფრჩხილები მკვლევრის წინასწარი წარმოდგენების გამოსარიცხად გამოიყენება, რომ რესპონდენტის სუბიექტურობა „დაიცვან“. ეს სრულიად სხვა მნიშვნელობაა.</p><p>ჩრდილოამერიკულ ნიადაგზე „დამყნობილმა“ (პრაგმატიზმი, სი, ჰუმანისტური ფსიქოლოგია) ფენომენოლოგიამ დაკარგა <b>ობიექტური ხასიათი და კრიტიკული სული</b>. შედეგი „თვითაღიარებით სუბიექტივისტური, ზოგჯერ ნარცისულიც“ და „აშკარად არაკრიტიკულია“.</p><p class="muted">ნამდვილი ფენომენოლოგია პირველ პირში ხდება: „არავის შეუძლია ჩვენ ნაცვლად გადადგას ნაბიჯი საგნებისკენ“.</p>` }
+      body:`<p>ინგლისურენოვან სამყაროში „ფენომენოლოგია“ ადამიანების <b>სუბიექტური, ყოველდღიური გამოცდილების</b> კვლევად იქცა. ჰუსერლის ფრჩხილები მკვლევრის წინასწარი წარმოდგენების გამოსარიცხად გამოიყენება, რომ რესპონდენტის სუბიექტურობა „დაიცვან“. ეს სრულიად სხვა მნიშვნელობაა.</p><p>ჩრდილოამერიკულ ნიადაგზე „დამყნობილმა“ (პრაგმატიზმი, სიმბოლური ინტერაქციონიზმი, ჰუმანისტური ფსიქოლოგია) ფენომენოლოგიამ დაკარგა <b>ობიექტური ხასიათი და კრიტიკული სული</b>. შედეგი „თვითაღიარებით სუბიექტივისტური, ზოგჯერ ნარცისულიც“ და „აშკარად არაკრიტიკულია“.</p><p class="muted">ნამდვილი ფენომენოლოგია პირველ პირში ხდება: „არავის შეუძლია ჩვენ ნაცვლად გადადგას ნაბიჯი საგნებისკენ“.</p>` }
   ]},
 
 { id:"t-herm", zone:"trunk", col:"R", order:4, accent:"int", cols:5, icon:"circle", era:"1800 → 1970-იანები",
@@ -805,7 +811,7 @@ links: [
   ["r-anc:kant","r-vienna:schlick","ანალიზური / სინთეზური"],
   ["r-comte:comte","r-vienna:neurath","პოზიტივიზმი → ლოგიკური პოზიტივიზმი"],
   ["r-vienna:wittgenstein","r-post:popper","ვერიფიკაცია → ფალსიფიკაცია"],
-  ["r-post:kuhn","t-core:montaigne","ზოგი გადადის კონსტრუქციონიზმზე"],
+  ["r-post:kuhn","t-core:","ზოგი გადადის კონსტრუქციონიზმზე"],
   ["r-quant:husserl","t-phen:husserl",""],
   ["t-core:brentano","t-phen:husserl","ინტენციონალობა"],
   ["t-phen:husserl","t-interp:schutz","ფენომენოლოგიური სოციოლოგია"],
@@ -814,8 +820,8 @@ links: [
   ["t-marx:marx","t-social:mannheim","ცოდნის სოციოლოგია"],
   ["t-herm:gadamer","t-habfreire:habermas","კრიტიკული ჰერმენევტიკა"],
   ["t-phen:merleauponty","t-habfreire:freire","ეგზისტენციალური ფენომენოლოგია"],
-  ["t-fem:rich","t-herm:ricoeur",""],
-  ["t-frank:adorno","c-modern:weber","მოდერნისტული კრიტიკა"],
+  ["t-herm:","t-fem:rich","ფემინისტური ჰერმენევტიკა"],
+  ["c-modern:weber","t-frank:adorno","მოდერნისტული კრიტიკა"],
   ["c-struct:saussure","c-post:derrida","ნიშანი → დიფერანსი"],
   ["c-struct:lacan","c-frfem:kristeva","ფსიქოანალიზი"],
   ["c-struct:levistrauss","t-critique:","ბრიკოლერი"],

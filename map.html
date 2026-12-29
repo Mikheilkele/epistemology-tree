@@ -118,9 +118,15 @@ kbd{font-family:inherit;font-size:12px;border:1px solid #bbb;border-bottom-width
 .ol7{margin:0;padding-left:22px;columns:2;column-gap:28px;font-size:14.5px}
 .ol7 li{margin-bottom:6px;break-inside:avoid}
 .venn{width:100%;height:auto;display:block;margin-bottom:8px}
-.venn circle{stroke:var(--subj);stroke-width:2}
-.venn .v1{fill:rgba(86,64,163,.12)} .venn .v2{fill:rgba(86,64,163,.22)} .venn .v3{fill:rgba(53,95,140,.14);stroke:var(--mod)}
-.venn text{font-size:12px;fill:var(--ink);font-family:var(--f-body)} .venn .sm{font-size:10px}
+.venn .m-box{fill:rgba(53,95,140,.11);stroke:var(--mod);stroke-width:1.7}
+.venn .p-box{fill:rgba(86,64,163,.10);stroke:var(--subj);stroke-width:1.7}
+.venn .outer-box{fill:none;stroke:var(--ink2);stroke-width:2}
+.venn .m-circ{fill:rgba(53,95,140,.13);stroke:var(--mod);stroke-width:2}
+.venn .p-circ{fill:rgba(86,64,163,.13);stroke:var(--subj);stroke-width:2}
+.venn .ring{fill:none;stroke-width:1.2;opacity:.55}
+.venn .arr{stroke:var(--ink);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.venn .arr-head{fill:var(--ink)}
+.venn text{font-size:11px;font-weight:600;fill:var(--ink);font-family:var(--f-body)} .venn .sm{font-size:9.5px}
 
 /* ── zone plaques ── */
 .zplate{position:absolute;display:flex;align-items:center;gap:34px;pointer-events:none}
